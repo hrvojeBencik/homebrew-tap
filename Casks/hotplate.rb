@@ -1,6 +1,6 @@
 cask "hotplate" do
-  version "1.1.1"
-  sha256 "4972f96326ee74f083f9753162bcf7773dd5cbb8823ad3a27bac9d91ba495071"
+  version "1.2.0"
+  sha256 "97c911e016159f230f79272b924c77f1656fec15519ca01be600e2b19bbfd3a3"
 
   url "https://github.com/hrvojeBencik/hotplate/releases/download/v#{version}/Hotplate-#{version}.dmg"
   name "Hotplate"
